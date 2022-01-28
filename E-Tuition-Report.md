@@ -1,0 +1,3 @@
+Our website is a e-tuition website and it’s a about students from key-stage 1 to 4 and helping them learn online with trusted and qualified tutors who can do online or face to face. By doing making E-Tuition we can give lessons to students, with all the subjects that the education department have given out, as in the national curriculum.
+
+By making E-Tuition we decided to make it on visual studio 2022 and make a razor pages version of it with models, a seeded database and CRUD and scaffolded pages to help build and design our website. 
